@@ -1,0 +1,17 @@
+.home {
+  max-width: 1500px;
+  margin: auto;
+}
+
+.home__banner {
+  width: 100%;
+  margin-bottom: -120px;
+}
+
+.home__products {
+  display: flex;
+  gap: 20px;
+  padding: 20px;
+  z-index: 1;
+  position: relative;
+}
